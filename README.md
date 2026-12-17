@@ -29,7 +29,7 @@ J = 0.5 × E-FAS + 0.3 × EG + 0.2 × completeness, computed per focus pair then
 
 ## 2. Regenerate and evaluate
 
-Use Linux and a BF16 CUDA GPU. We tested on a 48 GB RTX A6000. Models download on first use. Run any generator below once per output path.
+Use Linux and a BF16 CUDA GPU. We tested on a 48 GB RTX A6000. Models download on first use. Each generator writes a new file. M3 samples its plan with seed 0. Its original Test runs used A40 and L40 GPUs. Regeneration can vary across environments, so use the submitted outputs for the exact scores above.
 
 ```bash
 python3.12 -m venv .venv
