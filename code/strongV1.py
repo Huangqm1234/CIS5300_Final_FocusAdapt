@@ -92,11 +92,14 @@ class Qwen:
         return self.tok.decode(ids, skip_special_tokens=True)
 
 
-def strong(model, article, row, system=SYSTEM, template=USER):
-    user = template.format(title=article['title'], source=source(article),
+def instruction(article, row, template):
+    return template.format(title=article['title'], source=source(article),
                            required_topic_labels='\n'.join(f"### {t['label']}" for t in article['topics']),
                            focus_topic_label=focus(article, row), budget_tokens=row['budget_tokens'])
-    return model.decode(system, user, row['budget_tokens'] - 3)
+
+
+def strong(model, article, row, system=SYSTEM, template=USER):
+    return model.decode(system, instruction(article, row, template), row['budget_tokens'] - 3)
 
 
 def run(method, predict, *, batched=False):
@@ -104,7 +107,11 @@ def run(method, predict, *, batched=False):
     parser.add_argument('--split', choices=['dev', 'test'], default='test')
     parser.add_argument('--budget', type=int, choices=BUDGETS)
     parser.add_argument('--output', type=Path)
+    if method is None:
+        parser.add_argument('method', choices=['Hard', 'Soft', 'Hybrid'])
+        parser.add_argument('--rebuilt', action='store_true')
     args = parser.parse_args()
+    method = method or args.method
     suffix = f'_{args.budget}' if args.budget else ''
     dest = args.output or ROOT / 'runs' / args.split / f'{method}{suffix}.jsonl'
     if dest.exists() or dest.resolve().is_relative_to(ROOT / 'output'):
@@ -112,6 +119,8 @@ def run(method, predict, *, batched=False):
     import torch
     articles, rows = inputs(args.split)
     model = Qwen()
+    model.method = method
+    model.rebuilt = getattr(args, "rebuilt", False)
     predictions = []
     with torch.inference_mode():
         for b in [args.budget] if args.budget else BUDGETS:

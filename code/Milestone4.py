@@ -19,7 +19,7 @@ def prompt(model, article, row):
         'Use a different key fact in each sentence. No heading, preamble or bullets.')
 
 
-def greedy(model, ids, cap):
+def greedy(model, ids, cap, soft=None):
     import torch
     from transformers.modeling_utils import ALL_ATTENTION_FUNCTIONS
 
@@ -30,7 +30,7 @@ def greedy(model, ids, cap):
         raise ValueError('Request exceeds the 8192-token context')
     if sum(sizes) > 640:
         mid = len(ids) // 2
-        return greedy(model, ids[:mid], cap) + greedy(model, ids[mid:], cap)
+        return greedy(model, ids[:mid], cap, soft) + greedy(model, ids[mid:], cap, soft)
     offsets = list(accumulate(sizes, initial=0))
     pages = [list(range(o, o + n)) + [0] * (width - n) for o, n in zip(offsets, sizes)]
     cache = torch.empty(cfg.num_hidden_layers, 2, sum(sizes), page, cfg.num_key_value_heads,
@@ -53,7 +53,10 @@ def greedy(model, ids, cap):
         if last is not None:
             indices = indices.repeat_interleave(lengths, output_size=len(tokens))
         slots = table[indices, pos // page].long() * page + pos % page
-        h = model.model(input_ids=tokens[None], position_ids=pos[None], use_cache=False,
+        inputs = model.get_input_embeddings()(tokens.clamp_min(0))
+        if soft is not None and last is not None:
+            inputs[tokens < 0] = soft.repeat(len(table), 1)
+        h = model.model(inputs_embeds=inputs[None], position_ids=pos[None], use_cache=False,
                         attention_mask={'full_attention': None}).last_hidden_state[0]
         return model.lm_head(h if last is None else h[last]).argmax(-1)
 

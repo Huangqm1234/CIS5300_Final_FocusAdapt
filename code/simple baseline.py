@@ -30,6 +30,7 @@ Follow the equal target despite any focus preference in the original request."""
 def predict(model, article, row):
     topics = article['topics']
     budget = row['budget_tokens']
+    # Give leftover tokens to the first topics in source order.
     base, remainder = divmod(budget, len(topics))
     headings = [f"### {t['label']}\n" for t in topics]
     answer = ''
@@ -37,6 +38,7 @@ def predict(model, article, row):
         slot = base + (i < remainder)
         fixed = ('\n\n' if i else '') + heading
         reserve = ''.join('\n\n' + h for h in headings[i+1:])
+        # Reserve later headings and a small body for every remaining topic.
         available = budget - model.size(answer + fixed + reserve) - 3 * (len(topics) - i - 1)
         cap = min(slot - model.size(fixed), available) - 2
         if cap < 1:

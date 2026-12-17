@@ -198,12 +198,20 @@ def measure(p, article, facts, ev):
     essential = [(f['topic_id'], probs[f['fact_id']] >= .5) for f in facts if f['is_essential']]
     coverage = {t: mean(hit for k, hit in essential if k == t) for t in p['required_topic_ids']}
     background = mean(hit for k, hit in essential if k != focus)
-    fields = {k: p[k] for k in ('input', 'generated', 'calls')}
+    fields = {k: p[k] for k in ('input', 'generated', 'planning', 'calls')}
     fields.update(FEC=coverage[focus], BEC=background, completeness=complete(p['generated_text'], article['topics']),
                   displayed=ev['tokens'], total=p['input'] + p['generated'],
                   budget_utilization=ev['tokens'] / p['budget_tokens'], over_budget=ev['tokens'] > p['budget_tokens'],
                   FR=ev.get('FR', {}).get(focus), FF=ev.get('FF'), RD=ev.get('RD'))
     return fields, coverage, shares(ev, article['topics']), ev.get('FR', {})
+
+
+def harmonic(f, b):
+    return 2 * f * b / (f + b) if f + b else 0
+
+
+def objective(f, b, gain, complete):
+    return .5 * harmonic(f, b) + .3 * gain + .2 * complete
 
 
 def pair_score(pair, measurements):
@@ -214,9 +222,7 @@ def pair_score(pair, measurements):
         x, y = left[i], right[i]
         values = x.get(a), y.get(a), y.get(b), x.get(b)
         result[key] = None if None in values else (x[a] - y[a] + y[b] - x[b]) / 2
-    f, g = result['FEC'], result['BEC']
-    result['EFAS'] = 2 * f * g / (f + g) if f + g else 0
-    result['J'] = .5 * result['EFAS'] + .3 * result['EG'] + .2 * result['completeness']
+    result['J'] = objective(result['FEC'], result['BEC'], result['EG'], result['completeness'])
     return result
 
 
@@ -249,6 +255,7 @@ def evaluate(method, args, folder, articles, requests, facts, live):
             record[k] = average(values)
             if k in JUDGE:
                 record[k + '_valid'] = sum(x is not None for x in values)
+        record['EFAS'] = harmonic(record['FEC'], record['BEC'])
         results.append(record)
     macro = dict(method=method, budget='Macro')
     for key in list(results[0])[2:]:
@@ -260,7 +267,7 @@ def evaluate(method, args, folder, articles, requests, facts, live):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--split', choices=['test', 'dev'], default='test')
-    parser.add_argument('--method', choices=['Simple', 'Strong_V1', 'Strong_V2', 'M3', 'M4'])
+    parser.add_argument('--method', choices=['Simple', 'Strong_V1', 'Strong_V2', 'M3', 'M4', 'Hard', 'Soft', 'Hybrid'])
     parser.add_argument('--budget', type=int, choices=BUDGETS)
     parser.add_argument('--live', action='store_true')
     parser.add_argument('--glider', action='store_true')
