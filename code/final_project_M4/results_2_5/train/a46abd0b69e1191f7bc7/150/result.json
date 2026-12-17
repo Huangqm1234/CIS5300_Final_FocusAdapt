@@ -1,0 +1,996 @@
+{
+  "metrics": {
+    "FEC": 0.140625,
+    "BEC": 0.12292906746031747,
+    "EG": 0.015625,
+    "completeness": 0,
+    "EFAS": 0.07664383380846795,
+    "J": 0.04300941690423398,
+    "summary_tokens": 147,
+    "planning_tokens": 0,
+    "generated_tokens": 147,
+    "displayed_tokens": 147,
+    "budget_utilization": 0.98,
+    "input_tokens": 2690.125,
+    "cap_hits": 32,
+    "TG": null,
+    "section_gain": 0.009641624253975484,
+    "section_pairs": 16,
+    "length_limit": 1,
+    "truncation": 1,
+    "unfinished": 0.9375,
+    "omission": 1,
+    "redundancy": 0,
+    "focus_body": 25.5625,
+    "total_tokens": 2837.125,
+    "J_budget": -0.056990583095766024
+  },
+  "pairs": {
+    "wiki_14539_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.0,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": 0.04049604916593502,
+      "TG": null
+    },
+    "wiki_1461_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.26785714285714285,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": -0.033333333333333326,
+      "TG": null
+    },
+    "wiki_14640471_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.1,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": 0.0,
+      "TG": null
+    },
+    "wiki_19541494_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.0,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": 0.0,
+      "TG": null
+    },
+    "wiki_19553_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.0,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": -0.018248175182481757,
+      "TG": null
+    },
+    "wiki_202898_b150_p1": {
+      "FEC": 0.5,
+      "BEC": 0.08333333333333334,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.14285714285714288,
+      "J": 0.07142857142857144,
+      "section_gain": -0.02238805970149252,
+      "TG": null
+    },
+    "wiki_25202_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.18055555555555558,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": -0.00390625,
+      "TG": null
+    },
+    "wiki_25220_b150_p1": {
+      "FEC": 0.25,
+      "BEC": 0.0625,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.1,
+      "J": 0.05,
+      "section_gain": 0.0009328358208955112,
+      "TG": null
+    },
+    "wiki_26903_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.0,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": 0.11851851851851851,
+      "TG": null
+    },
+    "wiki_277289_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.125,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": 0.0,
+      "TG": null
+    },
+    "wiki_32472154_b150_p1": {
+      "FEC": 0.5,
+      "BEC": 0.18333333333333335,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.2682926829268293,
+      "J": 0.13414634146341464,
+      "section_gain": 0.002470522178551371,
+      "TG": null
+    },
+    "wiki_4122592_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.25,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": 0.0,
+      "TG": null
+    },
+    "wiki_4250553_b150_p1": {
+      "FEC": 0.5,
+      "BEC": 0.5714285714285714,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.5333333333333333,
+      "J": 0.26666666666666666,
+      "section_gain": 0.0,
+      "TG": null
+    },
+    "wiki_45086_b150_p1": {
+      "FEC": 0.25,
+      "BEC": 0.14285714285714288,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.18181818181818182,
+      "J": 0.09090909090909091,
+      "section_gain": 0.05199999999999999,
+      "TG": null
+    },
+    "wiki_5299_b150_p1": {
+      "FEC": 0.25,
+      "BEC": 0.0,
+      "EG": 0.25,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.075,
+      "section_gain": 0.017723880597014935,
+      "TG": null
+    },
+    "wiki_8145410_b150_p1": {
+      "FEC": 0.0,
+      "BEC": 0.0,
+      "EG": 0.0,
+      "completeness": 0,
+      "EFAS": 0.0,
+      "J": 0.0,
+      "section_gain": 0.0,
+      "TG": null
+    }
+  },
+  "details": [
+    {
+      "id": "wiki_1461_b150_p1_wiki_1461_t3",
+      "position": 3,
+      "body_tokens": [
+        40,
+        69,
+        26,
+        0,
+        0
+      ],
+      "focus_tokens": 26,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_1461_b150_p1_wiki_1461_t4",
+      "position": 4,
+      "body_tokens": [
+        40,
+        60,
+        35,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_8145410_b150_p1_wiki_8145410_t4",
+      "position": 4,
+      "body_tokens": [
+        79,
+        60,
+        0,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        3,
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": false,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_8145410_b150_p1_wiki_8145410_t5",
+      "position": 5,
+      "body_tokens": [
+        76,
+        64,
+        0,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        3,
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_32472154_b150_p1_wiki_32472154_t1",
+      "position": 1,
+      "body_tokens": [
+        54,
+        47,
+        36,
+        0,
+        0
+      ],
+      "focus_tokens": 54,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_32472154_b150_p1_wiki_32472154_t2",
+      "position": 2,
+      "body_tokens": [
+        41,
+        35,
+        38,
+        16,
+        0
+      ],
+      "focus_tokens": 35,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_202898_b150_p1_wiki_202898_t1",
+      "position": 1,
+      "body_tokens": [
+        62,
+        51,
+        21,
+        0,
+        0
+      ],
+      "focus_tokens": 62,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_202898_b150_p1_wiki_202898_t2",
+      "position": 2,
+      "body_tokens": [
+        64,
+        47,
+        23,
+        0,
+        0
+      ],
+      "focus_tokens": 47,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_277289_b150_p1_wiki_277289_t3",
+      "position": 3,
+      "body_tokens": [
+        101,
+        37,
+        0,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        3,
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_277289_b150_p1_wiki_277289_t4",
+      "position": 4,
+      "body_tokens": [
+        80,
+        57,
+        0,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        3,
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_25202_b150_p1_wiki_25202_t4",
+      "position": 4,
+      "body_tokens": [
+        46,
+        45,
+        37,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        5
+      ],
+      "empty": [
+        4
+      ],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_25202_b150_p1_wiki_25202_t5",
+      "position": 5,
+      "body_tokens": [
+        43,
+        45,
+        39,
+        1,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_19541494_b150_p1_wiki_19541494_t4",
+      "position": 4,
+      "body_tokens": [
+        67,
+        43,
+        23,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_19541494_b150_p1_wiki_19541494_t5",
+      "position": 5,
+      "body_tokens": [
+        78,
+        44,
+        13,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_14539_b150_p1_wiki_14539_t1",
+      "position": 1,
+      "body_tokens": [
+        51,
+        50,
+        33,
+        0,
+        0
+      ],
+      "focus_tokens": 51,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_14539_b150_p1_wiki_14539_t2",
+      "position": 2,
+      "body_tokens": [
+        56,
+        66,
+        14,
+        0,
+        0
+      ],
+      "focus_tokens": 66,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_25220_b150_p1_wiki_25220_t1",
+      "position": 1,
+      "body_tokens": [
+        64,
+        47,
+        23,
+        0,
+        0
+      ],
+      "focus_tokens": 64,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": false,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_25220_b150_p1_wiki_25220_t2",
+      "position": 2,
+      "body_tokens": [
+        62,
+        45,
+        29,
+        0,
+        0
+      ],
+      "focus_tokens": 45,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_26903_b150_p1_wiki_26903_t2",
+      "position": 2,
+      "body_tokens": [
+        45,
+        71,
+        19,
+        0,
+        0
+      ],
+      "focus_tokens": 71,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_26903_b150_p1_wiki_26903_t3",
+      "position": 3,
+      "body_tokens": [
+        45,
+        55,
+        35,
+        0,
+        0
+      ],
+      "focus_tokens": 35,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_4122592_b150_p1_wiki_4122592_t1",
+      "position": 1,
+      "body_tokens": [
+        75,
+        32,
+        29,
+        0,
+        0
+      ],
+      "focus_tokens": 75,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_4122592_b150_p1_wiki_4122592_t2",
+      "position": 2,
+      "body_tokens": [
+        75,
+        32,
+        29,
+        0,
+        0
+      ],
+      "focus_tokens": 32,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_19553_b150_p1_wiki_19553_t3",
+      "position": 3,
+      "body_tokens": [
+        58,
+        43,
+        36,
+        0
+      ],
+      "focus_tokens": 36,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_19553_b150_p1_wiki_19553_t4",
+      "position": 4,
+      "body_tokens": [
+        55,
+        41,
+        41,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_5299_b150_p1_wiki_5299_t2",
+      "position": 2,
+      "body_tokens": [
+        40,
+        52,
+        36,
+        0,
+        0
+      ],
+      "focus_tokens": 52,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        5
+      ],
+      "empty": [
+        4
+      ],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_5299_b150_p1_wiki_5299_t3",
+      "position": 3,
+      "body_tokens": [
+        48,
+        49,
+        37,
+        0,
+        0
+      ],
+      "focus_tokens": 37,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_14640471_b150_p1_wiki_14640471_t4",
+      "position": 4,
+      "body_tokens": [
+        58,
+        69,
+        7,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_14640471_b150_p1_wiki_14640471_t5",
+      "position": 5,
+      "body_tokens": [
+        73,
+        66,
+        0,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        3,
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_45086_b150_p1_wiki_45086_t4",
+      "position": 4,
+      "body_tokens": [
+        23,
+        43,
+        29,
+        30,
+        0
+      ],
+      "focus_tokens": 30,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_45086_b150_p1_wiki_45086_t5",
+      "position": 5,
+      "body_tokens": [
+        23,
+        49,
+        36,
+        17,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_4250553_b150_p1_wiki_4250553_t4",
+      "position": 4,
+      "body_tokens": [
+        68,
+        48,
+        21,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    },
+    {
+      "id": "wiki_4250553_b150_p1_wiki_4250553_t5",
+      "position": 5,
+      "body_tokens": [
+        73,
+        48,
+        16,
+        0,
+        0
+      ],
+      "focus_tokens": 0,
+      "generated": 147,
+      "cap": true,
+      "truncated": true,
+      "missing": [
+        4,
+        5
+      ],
+      "empty": [],
+      "unfinished": true,
+      "repeated_5grams": 0,
+      "redundant": false,
+      "length": 147,
+      "complete": false
+    }
+  ],
+  "errors": [
+    "15/16 swaps showed no positive essential coverage gain. Weakest swap cases 15 and 16: EG +0.000.",
+    "case 13, focus section 4; missed 2 focus and 7 background essentials; omitted sections 4, 5; hit decoding cap",
+    "case 14, focus section 5; missed 2 focus and 7 background essentials; omitted sections 4, 5; hit decoding cap"
+  ]
+}

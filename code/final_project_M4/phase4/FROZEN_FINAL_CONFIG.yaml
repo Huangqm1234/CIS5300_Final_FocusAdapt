@@ -1,0 +1,120 @@
+phase: Phase 4
+selection_split: dev
+frozen_after_dev: true
+model:
+  model_id: Qwen/Qwen3-4B
+  revision: 1cfa9a7208912126459214e8b04321603b3df60c
+  local_dir: models/Qwen3-4B
+  output_dir: outputs/model_scale/qwen3_4b/smoke
+  prompt: Explain the self-attention mechanism in a Transformer in three concise bullet
+    points.
+  enable_thinking: false
+  generation:
+    do_sample: false
+    num_beams: 1
+    max_new_tokens: 128
+    repetition_penalty: 1.0
+scoring:
+  model_id: cross-encoder/nli-deberta-v3-base
+  revision: 6c749ce3425cd33b46d187e45b92bbf96ee12ec7
+  threshold: 0.5
+  batch_size: 16
+  max_length: 512
+  device: auto
+  cache_dir: models/nli-cache
+  glider:
+    model_id: PatronusAI/glider
+    revision: 5639434e21faee47a8d3a092cd3105ab051c8b01
+    max_length: 8192
+    max_new_tokens: 1024
+    cache_dir: models/glider-cache
+judge_dtype: float16
+budgets:
+- 150
+- 250
+- 300
+- 500
+selection_rule:
+  primary: equal-budget macro of mean pair J
+  ties: highest unrounded macro J, then lower macro total inference tokens, then lower
+    population SD across budget J, then lexicographic method ID
+  near_tie_for_reporting_only: 0.005
+  glider: four baselines and best of each family, no impact on ranking
+  bootstrap_seed: 53004
+  bootstrap_draws: 50000
+winners:
+  soft: E4-Orig
+  hard: H5-Orig
+  hybrid: C2-56-Orig
+hybrid_components:
+- E4-56
+- H5-Orig
+primary: C2-56-Orig
+methods:
+  Simple:
+    family: baseline
+    baseline: Simple
+  Strong_V1:
+    family: baseline
+    baseline: Strong V1
+  Strong_V2:
+    family: baseline
+    baseline: Strong V2
+  M3:
+    family: baseline
+    baseline: M3
+  E4-Orig:
+    family: soft
+    soft: Orig
+    checkpoint: results_1_5/E4/epoch_5.safetensors
+    sha256: e28284d1cab31179f8b3ba521530d50b72743f2a1404d5f7614b003fc57b7ba8
+    virtual: 32
+  H5-Orig:
+    family: hard
+    hard: Orig
+    prompt: focus each section on one clear point. make sure the focus section has
+      three specific facts and the others have one key fact without extra details.
+    prompt_id: 9015d2b09d1d76687021
+  C2-56-Orig:
+    family: hybrid
+    soft: '56'
+    checkpoint: phase4/results/soft/56/epoch_5.safetensors
+    sha256: a809af601b4f3fbfef4c30f5774d0245b386cbd5e80db6dc42428d459a9b62a0
+    virtual: 32
+    hard: Orig
+    prompt: focus each section on one clear point. make sure the focus section has
+      three specific facts and the others have one key fact without extra details.
+    prompt_id: 9015d2b09d1d76687021
+  E4-56:
+    family: soft
+    soft: '56'
+    checkpoint: phase4/results/soft/56/epoch_5.safetensors
+    sha256: a809af601b4f3fbfef4c30f5774d0245b386cbd5e80db6dc42428d459a9b62a0
+    virtual: 32
+  C2-Orig-Orig:
+    family: hybrid
+    soft: Orig
+    checkpoint: results_1_5/E4/epoch_5.safetensors
+    sha256: e28284d1cab31179f8b3ba521530d50b72743f2a1404d5f7614b003fc57b7ba8
+    virtual: 32
+    hard: Orig
+    prompt: focus each section on one clear point. make sure the focus section has
+      three specific facts and the others have one key fact without extra details.
+    prompt_id: 9015d2b09d1d76687021
+macro_J_dev:
+  Simple: 0.3145330625867786
+  Strong_V1: 0.24922222938275435
+  Strong_V2: 0.16471016797423121
+  M3: 0.26905434318816424
+  E4-Orig: 0.22425736030694812
+  H5-Orig: 0.2665064186771964
+  C2-56-Orig: 0.2790410316597967
+  E4-56: 0.20357841083647538
+  C2-Orig-Orig: 0.26382344726880064
+freeze_sha256: 994cb67d044e349649ba97302d3c3f69d828f014c0403c8066a79173d8e569fc
+selection_sha256: 796916d20150ffa1f8d9e706f7530921170c643ebaa7e55fb888cd582d593d10
+generation:
+  new_methods: one greedy pass
+  virtual_position: before user im_end
+  thinking: false
+  cap: B-3

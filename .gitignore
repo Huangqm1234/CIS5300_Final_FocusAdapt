@@ -1,0 +1,14 @@
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+*.tar.gz
+*.zip
+*.pyc
+__pycache__/
+.venv/
+models/
+runs/
+rebuilt/
+
+weights.sha256

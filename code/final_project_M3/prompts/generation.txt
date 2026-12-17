@@ -1,0 +1,7 @@
+Write the final explanation of {article_title} using the original source and the content selected in the plan.
+
+Output every required heading once, in source order, with exactly ONE concise sentence beneath each heading. There are {topic_count} headings; the last is {last_heading}. No introduction, conclusion, or planning commentary.
+
+The sentence under {focus_label} should explain several complementary selected claims, joined with semicolons if useful. Each background sentence should preserve its central selected claim. State subjects and relationships explicitly; preserve precise time qualifiers and important modifiers. For an abbreviated plan quotation, recover the main assertion from its original sentence, then discard surrounding examples. Never join a subject to a predicate from a different source sentence. Retain the explicit core relationship before supporting details. Use compact source-grounded wording. Do not copy a full paragraph or expand the plan's excerpts into surrounding details.
+
+Length: at most {budget_tokens} Qwen tokens including headings. Each background sentence must be at most {background_words} words; the focus sentence may use up to {focus_words} words. Finish all sections within this budget. Write only the complete final explanation now.

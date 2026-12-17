@@ -1,0 +1,506 @@
+[
+  {
+    "doc_id": "wiki_6596",
+    "title": "Computer vision",
+    "attribution": "Wikipedia contributors, \"Computer vision\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Computer_vision&oldid=1379527564",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1379527564
+  },
+  {
+    "doc_id": "wiki_490620",
+    "title": "Human brain",
+    "attribution": "Wikipedia contributors, \"Human brain\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Human_brain&oldid=1380939970",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1380939970
+  },
+  {
+    "doc_id": "wiki_21523",
+    "title": "Neural network (machine learning)",
+    "attribution": "Wikipedia contributors, \"Neural network (machine learning)\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Neural_network_%28machine_learning%29&oldid=1382090148",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382090148
+  },
+  {
+    "doc_id": "wiki_24944",
+    "title": "Plate tectonics",
+    "attribution": "Wikipedia contributors, \"Plate tectonics\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Plate_tectonics&oldid=1381934246",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381934246
+  },
+  {
+    "doc_id": "wiki_202898",
+    "title": "Atmosphere of Earth",
+    "attribution": "Wikipedia contributors, \"Atmosphere of Earth\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Atmosphere_of_Earth&oldid=1381726987",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381726987
+  },
+  {
+    "doc_id": "wiki_66294",
+    "title": "Reinforcement learning",
+    "attribution": "Wikipedia contributors, \"Reinforcement learning\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Reinforcement_learning&oldid=1382044619",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382044619
+  },
+  {
+    "doc_id": "wiki_32472154",
+    "title": "Deep learning",
+    "attribution": "Wikipedia contributors, \"Deep learning\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Deep_learning&oldid=1383144667",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383144667
+  },
+  {
+    "doc_id": "wiki_87410",
+    "title": "Coral reef",
+    "attribution": "Wikipedia contributors, \"Coral reef\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Coral_reef&oldid=1383238587",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383238587
+  },
+  {
+    "doc_id": "wiki_14640471",
+    "title": "Mars",
+    "attribution": "Wikipedia contributors, \"Mars\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Mars&oldid=1381679380",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381679380
+  },
+  {
+    "doc_id": "wiki_24544",
+    "title": "Photosynthesis",
+    "attribution": "Wikipedia contributors, \"Photosynthesis\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Photosynthesis&oldid=1383248806",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383248806
+  },
+  {
+    "doc_id": "wiki_9236",
+    "title": "Evolution",
+    "attribution": "Wikipedia contributors, \"Evolution\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Evolution&oldid=1381515403",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381515403
+  },
+  {
+    "doc_id": "wiki_279350",
+    "title": "Electric vehicle",
+    "attribution": "Wikipedia contributors, \"Electric vehicle\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Electric_vehicle&oldid=1382872771",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382872771
+  },
+  {
+    "doc_id": "wiki_974",
+    "title": "Ada Lovelace",
+    "attribution": "Wikipedia contributors, \"Ada Lovelace\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Ada_Lovelace&oldid=1383337217",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383337217
+  },
+  {
+    "doc_id": "wiki_32571",
+    "title": "Volcano",
+    "attribution": "Wikipedia contributors, \"Volcano\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Volcano&oldid=1383463954",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383463954
+  },
+  {
+    "doc_id": "wiki_1461",
+    "title": "Apollo program",
+    "attribution": "Wikipedia contributors, \"Apollo program\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Apollo_program&oldid=1378112034",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1378112034
+  },
+  {
+    "doc_id": "wiki_233488",
+    "title": "Machine learning",
+    "attribution": "Wikipedia contributors, \"Machine learning\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Machine_learning&oldid=1383342267",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383342267
+  },
+  {
+    "doc_id": "wiki_25784",
+    "title": "Renewable energy",
+    "attribution": "Wikipedia contributors, \"Renewable energy\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Renewable_energy&oldid=1382745232",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382745232
+  },
+  {
+    "doc_id": "wiki_7955",
+    "title": "DNA",
+    "attribution": "Wikipedia contributors, \"DNA\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=DNA&oldid=1379332306",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1379332306
+  },
+  {
+    "doc_id": "wiki_14539",
+    "title": "Internet",
+    "attribution": "Wikipedia contributors, \"Internet\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Internet&oldid=1382587144",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382587144
+  },
+  {
+    "doc_id": "wiki_19174720",
+    "title": "Electric battery",
+    "attribution": "Wikipedia contributors, \"Electric battery\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Electric_battery&oldid=1380994996",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1380994996
+  },
+  {
+    "doc_id": "wiki_25220",
+    "title": "Quantum computing",
+    "attribution": "Wikipedia contributors, \"Quantum computing\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Quantum_computing&oldid=1383244248",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383244248
+  },
+  {
+    "doc_id": "wiki_25202",
+    "title": "Quantum mechanics",
+    "attribution": "Wikipedia contributors, \"Quantum mechanics\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Quantum_mechanics&oldid=1380701615",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1380701615
+  },
+  {
+    "doc_id": "wiki_20903754",
+    "title": "Robotics",
+    "attribution": "Wikipedia contributors, \"Robotics\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Robotics&oldid=1383463750",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383463750
+  },
+  {
+    "doc_id": "wiki_45086",
+    "title": "Biodiversity",
+    "attribution": "Wikipedia contributors, \"Biodiversity\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Biodiversity&oldid=1381944765",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381944765
+  },
+  {
+    "doc_id": "wiki_5042951",
+    "title": "Climate change",
+    "attribution": "Wikipedia contributors, \"Climate change\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Climate_change&oldid=1383409984",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383409984
+  },
+  {
+    "doc_id": "wiki_26903",
+    "title": "Solar System",
+    "attribution": "Wikipedia contributors, \"Solar System\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Solar_System&oldid=1383321539",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383321539
+  },
+  {
+    "doc_id": "wiki_4122592",
+    "title": "Computer network",
+    "attribution": "Wikipedia contributors, \"Computer network\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Computer_network&oldid=1382055874",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382055874
+  },
+  {
+    "doc_id": "wiki_4250553",
+    "title": "Gene",
+    "attribution": "Wikipedia contributors, \"Gene\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Gene&oldid=1381592197",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381592197
+  },
+  {
+    "doc_id": "wiki_8145410",
+    "title": "Charles Darwin",
+    "attribution": "Wikipedia contributors, \"Charles Darwin\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Charles_Darwin&oldid=1382397901",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382397901
+  },
+  {
+    "doc_id": "wiki_32473",
+    "title": "Vaccination",
+    "attribution": "Wikipedia contributors, \"Vaccination\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Vaccination&oldid=1380558930",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1380558930
+  },
+  {
+    "doc_id": "wiki_25781",
+    "title": "Robot",
+    "attribution": "Wikipedia contributors, \"Robot\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Robot&oldid=1383149690",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383149690
+  },
+  {
+    "doc_id": "wiki_23862",
+    "title": "Python (programming language)",
+    "attribution": "Wikipedia contributors, \"Python (programming language)\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Python_%28programming_language%29&oldid=1383174642",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383174642
+  },
+  {
+    "doc_id": "wiki_14958",
+    "title": "Immune system",
+    "attribution": "Wikipedia contributors, \"Immune system\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Immune_system&oldid=1378735926",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1378735926
+  },
+  {
+    "doc_id": "wiki_8377",
+    "title": "Database",
+    "attribution": "Wikipedia contributors, \"Database\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Database&oldid=1383142210",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383142210
+  },
+  {
+    "doc_id": "wiki_113728",
+    "title": "Geothermal energy",
+    "attribution": "Wikipedia contributors, \"Geothermal energy\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Geothermal_energy&oldid=1381098785",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381098785
+  },
+  {
+    "doc_id": "wiki_12266",
+    "title": "Genetics",
+    "attribution": "Wikipedia contributors, \"Genetics\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Genetics&oldid=1380286629",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1380286629
+  },
+  {
+    "doc_id": "wiki_1305947",
+    "title": "3D printing",
+    "attribution": "Wikipedia contributors, \"3D printing\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=3D_printing&oldid=1383296191",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383296191
+  },
+  {
+    "doc_id": "wiki_10106",
+    "title": "Earthquake",
+    "attribution": "Wikipedia contributors, \"Earthquake\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Earthquake&oldid=1379800890",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1379800890
+  },
+  {
+    "doc_id": "wiki_27683",
+    "title": "Satellite",
+    "attribution": "Wikipedia contributors, \"Satellite\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Satellite&oldid=1382283085",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382283085
+  },
+  {
+    "doc_id": "wiki_19167679",
+    "title": "Virus",
+    "attribution": "Wikipedia contributors, \"Virus\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Virus&oldid=1379186090",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1379186090
+  },
+  {
+    "doc_id": "wiki_188543",
+    "title": "Biofuel",
+    "attribution": "Wikipedia contributors, \"Biofuel\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Biofuel&oldid=1376043223",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1376043223
+  },
+  {
+    "doc_id": "wiki_19541494",
+    "title": "Cloud computing",
+    "attribution": "Wikipedia contributors, \"Cloud computing\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Cloud_computing&oldid=1382131775",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382131775
+  },
+  {
+    "doc_id": "wiki_29468",
+    "title": "Speech recognition",
+    "attribution": "Wikipedia contributors, \"Speech recognition\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Speech_recognition&oldid=1380060991",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1380060991
+  },
+  {
+    "doc_id": "wiki_19553",
+    "title": "Microprocessor",
+    "attribution": "Wikipedia contributors, \"Microprocessor\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Microprocessor&oldid=1382226167",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382226167
+  },
+  {
+    "doc_id": "wiki_5299",
+    "title": "Carbon",
+    "attribution": "Wikipedia contributors, \"Carbon\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Carbon&oldid=1382887589",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382887589
+  },
+  {
+    "doc_id": "wiki_12057519",
+    "title": "Internet of things",
+    "attribution": "Wikipedia contributors, \"Internet of things\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Internet_of_things&oldid=1383234762",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383234762
+  },
+  {
+    "doc_id": "wiki_4230",
+    "title": "Cell (biology)",
+    "attribution": "Wikipedia contributors, \"Cell (biology)\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Cell_%28biology%29&oldid=1382355398",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382355398
+  },
+  {
+    "doc_id": "wiki_3410",
+    "title": "Bird",
+    "attribution": "Wikipedia contributors, \"Bird\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Bird&oldid=1382763839",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382763839
+  },
+  {
+    "doc_id": "wiki_13690575",
+    "title": "Solar power",
+    "attribution": "Wikipedia contributors, \"Solar power\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Solar_power&oldid=1383354914",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383354914
+  },
+  {
+    "doc_id": "wiki_27709",
+    "title": "Semiconductor",
+    "attribution": "Wikipedia contributors, \"Semiconductor\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Semiconductor&oldid=1380042956",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1380042956
+  },
+  {
+    "doc_id": "wiki_8282374",
+    "title": "Tropical cyclone",
+    "attribution": "Wikipedia contributors, \"Tropical cyclone\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Tropical_cyclone&oldid=1381700130",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381700130
+  },
+  {
+    "doc_id": "wiki_277289",
+    "title": "Wind power",
+    "attribution": "Wikipedia contributors, \"Wind power\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Wind_power&oldid=1383443581",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383443581
+  },
+  {
+    "doc_id": "wiki_22194",
+    "title": "Operating system",
+    "attribution": "Wikipedia contributors, \"Operating system\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Operating_system&oldid=1378031792",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1378031792
+  },
+  {
+    "doc_id": "wiki_18838",
+    "title": "Mammal",
+    "attribution": "Wikipedia contributors, \"Mammal\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Mammal&oldid=1382842182",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1382842182
+  },
+  {
+    "doc_id": "wiki_1805",
+    "title": "Antibiotic",
+    "attribution": "Wikipedia contributors, \"Antibiotic\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Antibiotic&oldid=1383437383",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1383437383
+  },
+  {
+    "doc_id": "wiki_15150",
+    "title": "Integrated circuit",
+    "attribution": "Wikipedia contributors, \"Integrated circuit\"",
+    "source_url": "https://en.wikipedia.org/w/index.php?title=Integrated_circuit&oldid=1381605224",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "wikipedia_revision_id": 1381605224
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "method": "aligned",
+  "control": "lead",
+  "budgets": [
+    150,
+    250,
+    300,
+    500
+  ],
+  "selection": "none",
+  "frozen": {
+    "methods": [
+      "aligned"
+    ],
+    "files": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit.py": "f8c98bc254a818828aaee3dd1f5ef52dea86b3fe830839a88af412da35560009",
+      "compose.py": "43b0f53c2656f583ff9b4d94f37717d159efabe1e90b83ff8fb3b7de93aadbae",
+      "direct.py": "d0bd637e413090f093f64e8a4ee881d95a71376117140218275f1a86760ea6bd",
+      "experiment.py": "53866e13d93ba408bfa8bd592114eb54ab155ffb164c25df8d05ac42400a2138",
+      "run.py": "d697889969d24f3b798065a5d11f3eea8e54d5a28aa4b01e2e4dc592bdf97fe8",
+      "summary.py": "6375e811380f702e6b5b142e171f0a90ff8578b38081b275f8d06cb16ac1f827",
+      "split.json": "ed87260cb50cb34088011b0436802f42e7e27787ae1f711e36b7d75eaf7dc1fe"
+    }
+  },
+  "doc_ids": {
+    "dev": [
+      "wiki_76086",
+      "wiki_1164",
+      "wiki_8013",
+      "wiki_61603971",
+      "wiki_33306",
+      "wiki_9257",
+      "wiki_381399",
+      "wiki_22303"
+    ],
+    "test": [
+      "wiki_736",
+      "wiki_28431",
+      "wiki_7070301",
+      "wiki_18842359",
+      "wiki_23634",
+      "wiki_8501",
+      "wiki_22153",
+      "wiki_13255",
+      "wiki_21175",
+      "wiki_21652",
+      "wiki_18934432",
+      "wiki_9028799",
+      "wiki_42888",
+      "wiki_7398",
+      "wiki_30011",
+      "wiki_23366462"
+    ]
+  },
+  "sha256": {
+    "final_project_M4/phase7/run.py": "f261b3555598978eff849d8a1ea0d3e7d3b03bf223bfc70b05845e2e5040dac4",
+    "final_project_M4/phase6/confirm.json": "a321f0e6adae591047223c6a7e75f8b0a386f69afbab46c6b864f951e6dbe835",
+    "final_project_M3/src/score.py": "a72f0b1f9d9018f3ad88d25f937755639490f4b58b9c8848ffec05b14788a47a",
+    "final_project_M4/phase15/selection.py": "5f4a6f6454dbd2a98a6556236e0b3d98d4d218c70d013fb36db48a238604a063",
+    "final_project_M3/data/dev/articles.jsonl": "4fc1f6b787ac3a691bb0a23b775b0729105746961ac609ff5d3ccd9270a2b3e6",
+    "final_project_M3/data/dev/facts.jsonl": "bd4dcd2dce4c557cc70a3859bd9f4c0172e0a051ac47131aa67693a9ade25b6d",
+    "final_project_M3/data/dev/requests.jsonl": "9a4e2712bb54b865dbc558e6f97cd8b2f8e658d73140f128571aac2aa2447e1c",
+    "final_project_M3/data/test/articles.jsonl": "93ba07550ed840824e0b0890335bd7b03febf19ca9059cd92ae2b2a4370861fe",
+    "final_project_M3/data/test/facts.jsonl": "c773682ffa5e51f4d59d20a4d8a7f0918ec7fbe2426d480faf5bcc3140f979b7",
+    "final_project_M3/data/test/requests.jsonl": "e36a1ea20d3b56d20c492f31a54831efab6a171236f16a89808fa694b66dfcd6",
+    "final_project_M3/data/dev/requests_all.jsonl": "8f17f45433e487ecc7f52aa50ef5593c937423c0626a9d3c74824fc3450b1aa2",
+    "final_project_M3/data/test/requests_all.jsonl": "f46d0e3eed1d15456c0341c0c04d1899cf519f76c5533c3f86d5f684a1cd0463"
+  }
+}

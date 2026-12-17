@@ -1,0 +1,165 @@
+{
+  "models": {
+    "Simple": {
+      "family": "baseline",
+      "baseline": "Simple"
+    },
+    "Strong_V1": {
+      "family": "baseline",
+      "baseline": "Strong V1"
+    },
+    "Strong_V2": {
+      "family": "baseline",
+      "baseline": "Strong V2"
+    },
+    "M3": {
+      "family": "baseline",
+      "baseline": "M3"
+    },
+    "E4-Orig": {
+      "family": "soft",
+      "soft": "Orig",
+      "checkpoint": "results_1_5/E4/epoch_5.safetensors",
+      "sha256": "e28284d1cab31179f8b3ba521530d50b72743f2a1404d5f7614b003fc57b7ba8",
+      "virtual": 32
+    },
+    "E4-32": {
+      "family": "soft",
+      "soft": "32",
+      "checkpoint": "phase4/results/soft/32/epoch_5.safetensors",
+      "sha256": "65e46055396b109f4029dbb027b04d6234d0ffb982030dab44f47e2b813c947b",
+      "virtual": 32
+    },
+    "E4-56": {
+      "family": "soft",
+      "soft": "56",
+      "checkpoint": "phase4/results/soft/56/epoch_5.safetensors",
+      "sha256": "a809af601b4f3fbfef4c30f5774d0245b386cbd5e80db6dc42428d459a9b62a0",
+      "virtual": 32
+    },
+    "H5-Orig": {
+      "family": "hard",
+      "hard": "Orig",
+      "prompt": "focus each section on one clear point. make sure the focus section has three specific facts and the others have one key fact without extra details.",
+      "prompt_id": "9015d2b09d1d76687021"
+    },
+    "H5-32": {
+      "family": "hard",
+      "hard": "32",
+      "prompt": "Preserve one central claim per background section. Give the focus three specific facts. Use compact complete sentences, exact headings, and no introduction or conclusion.",
+      "prompt_id": "a46abd0b69e1191f7bc7"
+    },
+    "H5-56": {
+      "family": "hard",
+      "hard": "56",
+      "prompt": "Preserve one central claim per background section. Give the focus three specific facts. Use compact complete sentences, exact headings, and no introduction or conclusion.",
+      "prompt_id": "a46abd0b69e1191f7bc7"
+    },
+    "C2-Orig-Orig": {
+      "family": "hybrid",
+      "soft": "Orig",
+      "checkpoint": "results_1_5/E4/epoch_5.safetensors",
+      "sha256": "e28284d1cab31179f8b3ba521530d50b72743f2a1404d5f7614b003fc57b7ba8",
+      "virtual": 32,
+      "hard": "Orig",
+      "prompt": "focus each section on one clear point. make sure the focus section has three specific facts and the others have one key fact without extra details.",
+      "prompt_id": "9015d2b09d1d76687021"
+    },
+    "C2-Orig-32": {
+      "family": "hybrid",
+      "soft": "Orig",
+      "checkpoint": "results_1_5/E4/epoch_5.safetensors",
+      "sha256": "e28284d1cab31179f8b3ba521530d50b72743f2a1404d5f7614b003fc57b7ba8",
+      "virtual": 32,
+      "hard": "32",
+      "prompt": "Preserve one central claim per background section. Give the focus three specific facts. Use compact complete sentences, exact headings, and no introduction or conclusion.",
+      "prompt_id": "a46abd0b69e1191f7bc7"
+    },
+    "C2-Orig-56": {
+      "family": "hybrid",
+      "soft": "Orig",
+      "checkpoint": "results_1_5/E4/epoch_5.safetensors",
+      "sha256": "e28284d1cab31179f8b3ba521530d50b72743f2a1404d5f7614b003fc57b7ba8",
+      "virtual": 32,
+      "hard": "56",
+      "prompt": "Preserve one central claim per background section. Give the focus three specific facts. Use compact complete sentences, exact headings, and no introduction or conclusion.",
+      "prompt_id": "a46abd0b69e1191f7bc7"
+    },
+    "C2-32-Orig": {
+      "family": "hybrid",
+      "soft": "32",
+      "checkpoint": "phase4/results/soft/32/epoch_5.safetensors",
+      "sha256": "65e46055396b109f4029dbb027b04d6234d0ffb982030dab44f47e2b813c947b",
+      "virtual": 32,
+      "hard": "Orig",
+      "prompt": "focus each section on one clear point. make sure the focus section has three specific facts and the others have one key fact without extra details.",
+      "prompt_id": "9015d2b09d1d76687021"
+    },
+    "C2-32-32": {
+      "family": "hybrid",
+      "soft": "32",
+      "checkpoint": "phase4/results/soft/32/epoch_5.safetensors",
+      "sha256": "65e46055396b109f4029dbb027b04d6234d0ffb982030dab44f47e2b813c947b",
+      "virtual": 32,
+      "hard": "32",
+      "prompt": "Preserve one central claim per background section. Give the focus three specific facts. Use compact complete sentences, exact headings, and no introduction or conclusion.",
+      "prompt_id": "a46abd0b69e1191f7bc7"
+    },
+    "C2-32-56": {
+      "family": "hybrid",
+      "soft": "32",
+      "checkpoint": "phase4/results/soft/32/epoch_5.safetensors",
+      "sha256": "65e46055396b109f4029dbb027b04d6234d0ffb982030dab44f47e2b813c947b",
+      "virtual": 32,
+      "hard": "56",
+      "prompt": "Preserve one central claim per background section. Give the focus three specific facts. Use compact complete sentences, exact headings, and no introduction or conclusion.",
+      "prompt_id": "a46abd0b69e1191f7bc7"
+    },
+    "C2-56-Orig": {
+      "family": "hybrid",
+      "soft": "56",
+      "checkpoint": "phase4/results/soft/56/epoch_5.safetensors",
+      "sha256": "a809af601b4f3fbfef4c30f5774d0245b386cbd5e80db6dc42428d459a9b62a0",
+      "virtual": 32,
+      "hard": "Orig",
+      "prompt": "focus each section on one clear point. make sure the focus section has three specific facts and the others have one key fact without extra details.",
+      "prompt_id": "9015d2b09d1d76687021"
+    },
+    "C2-56-32": {
+      "family": "hybrid",
+      "soft": "56",
+      "checkpoint": "phase4/results/soft/56/epoch_5.safetensors",
+      "sha256": "a809af601b4f3fbfef4c30f5774d0245b386cbd5e80db6dc42428d459a9b62a0",
+      "virtual": 32,
+      "hard": "32",
+      "prompt": "Preserve one central claim per background section. Give the focus three specific facts. Use compact complete sentences, exact headings, and no introduction or conclusion.",
+      "prompt_id": "a46abd0b69e1191f7bc7"
+    },
+    "C2-56-56": {
+      "family": "hybrid",
+      "soft": "56",
+      "checkpoint": "phase4/results/soft/56/epoch_5.safetensors",
+      "sha256": "a809af601b4f3fbfef4c30f5774d0245b386cbd5e80db6dc42428d459a9b62a0",
+      "virtual": 32,
+      "hard": "56",
+      "prompt": "Preserve one central claim per background section. Give the focus three specific facts. Use compact complete sentences, exact headings, and no introduction or conclusion.",
+      "prompt_id": "a46abd0b69e1191f7bc7"
+    }
+  },
+  "rules": {
+    "primary": "equal-budget macro of mean pair J",
+    "ties": "highest unrounded macro J, then lower macro total inference tokens, then lower population SD across budget J, then lexicographic method ID",
+    "near_tie_for_reporting_only": 0.005,
+    "glider": "four baselines and best of each family, no impact on ranking",
+    "bootstrap_seed": 53004,
+    "bootstrap_draws": 50000
+  },
+  "budgets": [
+    150,
+    250,
+    300,
+    500
+  ],
+  "primary": "J=0.5 EFAS+0.3 EG+0.2 completeness; pair, article, equal budgets",
+  "source": "806ef1454e1125d3abf64891af96cf7683f5ea0137c0b65eea531b98eb0c74a9"
+}

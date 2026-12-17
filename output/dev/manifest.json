@@ -1,0 +1,29 @@
+{
+  "split": "dev",
+  "methods": [
+    "M4",
+    "lead",
+    "Simple",
+    "Strong_V1",
+    "Strong_V2",
+    "M3",
+    "E4-Orig",
+    "E4-32",
+    "E4-56",
+    "H5-Orig",
+    "H5-32",
+    "H5-56",
+    "C2-Orig-Orig",
+    "C2-Orig-32",
+    "C2-Orig-56",
+    "C2-32-Orig",
+    "C2-32-32",
+    "C2-32-56",
+    "C2-56-Orig",
+    "C2-56-32",
+    "C2-56-56"
+  ],
+  "input_sha256": "17d062992f5e3f9db10f9ef14e8549d71e1c2c487384984dcf1c3ea96aa7cdcf",
+  "nli_revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+  "glider_revision": "5639434e21faee47a8d3a092cd3105ab051c8b01"
+}

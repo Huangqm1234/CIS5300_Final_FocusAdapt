@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "methods": [
+    "M4",
+    "lead",
+    "Simple",
+    "Strong_V1",
+    "Strong_V2",
+    "M3",
+    "E4-Orig",
+    "E4-56",
+    "H5-Orig",
+    "C2-Orig-Orig",
+    "C2-56-Orig"
+  ],
+  "input_sha256": "058146f977874bdea70d35dae63c0588d0f77d3f1b1c6be71559e77e751085ca",
+  "nli_revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+  "glider_revision": "5639434e21faee47a8d3a092cd3105ab051c8b01"
+}
