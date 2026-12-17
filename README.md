@@ -4,7 +4,7 @@ Run from the project root. These five methods use frozen Qwen3-4B and need no pr
 
 ## Files
 
-- `data/{train,dev,test}/` holds 56, 8 and 16 articles, respectively, with facts and paired focus requests at 150, 250, 300 and 500 tokens. Wikipedia revisions and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution are in the article records.
+- `data/{train,dev,test}/` holds 56, 8 and 16 articles, respectively. Each split contains three JSON arrays in `articles.json`, `facts.json` and `requests.json`. Paired requests use budgets of 150, 250, 300 and 500 tokens. Article records include Wikipedia revisions and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution.
 - `code/` contains the five generators below and `scoring.py`. The generators share the data loader and Qwen runner in `strongV1.py`.
 - `output/{dev,test}/` contains predictions by method, `gold.jsonl` and cached NLI and GLIDER evidence. Match predictions by `request_id` and facts by `doc_id` and `topic_id`.
 

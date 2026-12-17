@@ -29,13 +29,13 @@ Write the complete explanation now."""
 
 def read(path):
     with path.open(encoding='utf-8') as f:
-        return [json.loads(line) for line in f]
+        return json.load(f) if path.suffix == '.json' else [json.loads(line) for line in f]
 
 
 def inputs(split):
     folder = ROOT / 'data' / split
-    articles = {a['doc_id']: a for a in read(folder / 'articles.jsonl')}
-    rows = sorted(read(folder / 'requests.jsonl'), key=lambda r: r['budget_tokens'])
+    articles = {a['doc_id']: a for a in read(folder / 'articles.json')}
+    rows = sorted(read(folder / 'requests.json'), key=lambda r: r['budget_tokens'])
     return articles, rows
 
 
