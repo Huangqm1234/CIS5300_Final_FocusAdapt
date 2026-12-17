@@ -1,5 +1,0 @@
-{"fact_id":"demo_swap_cat_f1","doc_id":"demo_swap","topic_id":"demo_swap_cat","claim":"The cat is sleeping.","is_essential":true,"verification_status":"verified_by_team","essentiality_status":"reviewed_by_team"}
-{"fact_id":"demo_swap_apple_f2","doc_id":"demo_swap","topic_id":"demo_swap_apple","claim":"The apple is red.","is_essential":true,"verification_status":"verified_by_team","essentiality_status":"reviewed_by_team"}
-{"fact_id":"demo_swap_apple_f3","doc_id":"demo_swap","topic_id":"demo_swap_apple","claim":"The apple is sweet.","is_essential":false,"verification_status":"verified_by_team","essentiality_status":"reviewed_by_team"}
-{"fact_id":"demo_swap_boat_f4","doc_id":"demo_swap","topic_id":"demo_swap_boat","claim":"The boat is blue.","is_essential":true,"verification_status":"verified_by_team","essentiality_status":"reviewed_by_team"}
-{"fact_id":"demo_swap_boat_f5","doc_id":"demo_swap","topic_id":"demo_swap_boat","claim":"The boat has a sail.","is_essential":false,"verification_status":"verified_by_team","essentiality_status":"reviewed_by_team"}

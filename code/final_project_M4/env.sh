@@ -1,6 +1,0 @@
-cd "$(dirname "${BASH_SOURCE[0]}")"
-export PYTHONPATH="$PWD/..:$PWD"
-export PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false
-export HF_HOME="$PWD/models/hf" TRANSFORMERS_NO_ADVISORY_WARNINGS=1
-export PYTORCH_ALLOC_CONF=expandable_segments:True
-export PATH="$PWD/.venv/bin:$PATH"

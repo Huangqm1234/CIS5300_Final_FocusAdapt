@@ -1,8 +1,0 @@
-method: hard
-candidates: 4
-iterations: 5
-top_k: 5
-temperature: 0.8
-seed: 5300
-max_instruction_tokens: 96
-sample_cap: 112
