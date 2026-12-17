@@ -1,0 +1,11 @@
+torch==2.12.1
+numpy==2.5.0
+matplotlib==3.11.0
+transformers==5.3.0
+accelerate==1.13.0
+huggingface_hub==1.11.0
+safetensors==0.7.0
+PyYAML==6.0.3
+sentencepiece==0.2.3
+protobuf==7.37.0
+tokenizers==0.22.2
