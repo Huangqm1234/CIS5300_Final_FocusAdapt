@@ -1,45 +1,71 @@
 # FocusAdapt
 
-FocusAdapt summarizes a Wikipedia article under a token limit, emphasizing the user's chosen topic while preserving essential background facts.
+FocusAdapt summarizes a Wikipedia article within a token limit. It gives the reader’s chosen topic more detail while keeping essential background facts.
 
-- `data/` contains 56 train, 8 dev and 16 test articles, paired requests and annotated facts.
-- `code/` contains the generators, prompt optimization and evaluation scripts.
-- `output/` contains Dev and Test predictions, gold labels and cached NLI and GLIDER scores.
+## Check the results
 
-## Reproduce the report
-
-Run from the project root with Python 3.12. Scoring saved predictions requires no GPU or extra packages.
+Open a terminal in the folder containing this README. Run this command with Python 3.12.
 
 ```bash
-python code/collect_data.py
-python code/scoring.py --csv runs/test.csv
-python code/scoring.py --split dev --csv runs/dev.csv
+python code/scoring.py
 ```
 
-The CSVs cover Tables 2–5. E-FAS averages the harmonic mean of FEC and BEC across four budgets. Missing judge scores are excluded.
+This scores all eight methods using saved predictions. No GPU or extra packages are needed.
 
-| Test average | FEC | BEC | E-FAS | EG | Complete | Decoded tokens |
-|---|---:|---:|---:|---:|---:|---:|
-| M3 | 33.85% | 25.86% | 29.19% | 6.25 pp | 61.72% | 1,327.62 |
-| M4 | 60.42% | 28.80% | 38.98% | 30.47 pp | 100% | 139.05 |
+| Test average | M3 | M4 |
+|---|---:|---:|
+| Focus coverage | 33.85% | 60.42% |
+| Background coverage | 25.86% | 28.80% |
+| Balance (E-FAS) | 29.19% | 38.98% |
+| Focus gain (EG) | 6.25 pp | 30.47 pp |
+| Complete summaries | 61.72% | 100% |
+| Decoded tokens | 1,327.62 | 139.05 |
 
-M3 counts planning tokens. M4 generates one focus draft and selects source sentences. M4 was evaluated after reviewing earlier Test results.
+M3 writes a plan before summarizing. M4 drafts the focus section once, then selects sentences from the article. The token counts include M3’s plan and M4’s draft.
 
-## Generate and score new summaries
+These commands export the scores for Tables 2–5.
 
-Use Linux and a BF16 CUDA GPU. Models download on first use.
+```bash
+python code/scoring.py --csv runs/test.csv
+python code/scoring.py --split dev \
+  --csv runs/dev.csv
+```
+
+## Project files
+
+- `data/` — 56 training, 8 dev and 16 test articles, requests and facts.
+- `code/` — generation, optimization and scoring scripts.
+- `output/` — saved predictions, gold labels and evaluation scores.
+- `runs/` — new results created by your commands.
+
+## Generate new summaries
+
+Use Linux and a CUDA GPU with BF16 support. Models download on first use.
+
+### 1. Install dependencies
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install torch==2.12.1 transformers==5.3.0 accelerate==1.13.0 sentencepiece==0.2.3 protobuf==7.37.0 matplotlib==3.11.0
-python code/Milestone4.py
-python code/scoring.py --live --method M4 --predictions runs/test/M4.jsonl
+python -m pip install torch==2.12.1 \
+  transformers==5.3.0 accelerate==1.13.0 \
+  sentencepiece==0.2.3 protobuf==7.37.0 \
+  matplotlib==3.11.0
 ```
 
-Add `--glider` for judge scores. Run `python code/figure.py` after creating `runs/test.csv` to reproduce Figure 2.
+### 2. Run and score M4
 
-Other generators use the same defaults. For a quick run, add `--split dev --budget 150`.
+```bash
+python code/Milestone4.py
+python code/scoring.py --live --method M4 \
+  --predictions runs/test/M4.jsonl
+```
+
+Add `--glider` to the scoring command for LLM judge scores.
+
+### 3. Try another method
+
+Choose one command. Add `--split dev --budget 150` for a short run.
 
 ```bash
 python "code/simple baseline.py"
@@ -47,13 +73,19 @@ python code/strongV1.py
 python code/strongV2.py
 python code/Milestone3.py
 python code/prompts.py Hard
-```
-
-The submission archive includes Soft and Hybrid weights. **GitHub users** must first run `python code/optimize.py Soft` and `python code/optimize.py Hybrid`.
-
-```bash
 python code/prompts.py Soft
 python code/prompts.py Hybrid
 ```
 
-To repeat the hard prompt search, run `python code/optimize.py Hard`. Add `--rebuilt` to `prompts.py` to use rebuilt artifacts. New runs may vary.
+**Soft and Hybrid** use the weights included in the submission archive. If you cloned the GitHub repository, train the method you need first.
+
+```bash
+python code/optimize.py Soft
+python code/optimize.py Hybrid
+```
+
+## Other commands
+
+- Check the dataset with `python code/collect_data.py`.
+- Recreate Figure 2 with `python code/figure.py` after exporting `runs/test.csv`.
+- Repeat the prompt search with `python code/optimize.py Hard`, then run `python code/prompts.py Hard --rebuilt`.
